@@ -1,44 +1,148 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="600"
-     height="180"
-     viewBox="0 0 600 180">
+     width="800"
+     height="440"
+     viewBox="0 0 800 440">
 
-  <rect width="600"
-        height="180"
+  <!-- Typography and colors -->
+  <style>
+    text {
+      font-family: "SFMono-Regular", Consolas,
+                   "Liberation Mono", monospace;
+      font-size: 13px;
+    }
+
+    .heading {
+      fill: #83a9d4;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .section {
+      fill: #83a9d4;
+      font-weight: bold;
+    }
+
+    .key {
+      fill: #83a9d4;
+    }
+
+    .value {
+      fill: #c9d1d9;
+    }
+
+    .art {
+      fill: #83a9d4;
+      font-size: 12px;
+    }
+  </style>
+
+  <!-- Terminal background -->
+  <rect width="800"
+        height="440"
         rx="8"
         fill="#0d1117"/>
 
-  <text x="25"
-        y="40"
-        font-family="monospace"
-        font-size="18"
-        fill="#83a9d4">
+  <!-- ASCII artwork -->
+  <g class="art" xml:space="preserve">
+    <text x="18" y="65">          .--------.</text>
+    <text x="18" y="79">         /          \</text>
+    <text x="18" y="93">        /            \</text>
+    <text x="18" y="107">       /   .------.   \</text>
+    <text x="18" y="121">      |   /        \   |</text>
+    <text x="18" y="135">      |  |   O  O   |  |</text>
+    <text x="18" y="149">      |  |    &lt;&gt;    |  |</text>
+    <text x="18" y="163">      |   \________/   |</text>
+    <text x="18" y="177">     /|                |\</text>
+    <text x="18" y="191">    / |                | \</text>
+    <text x="18" y="205">   /  |                |  \</text>
+    <text x="18" y="219">  |   |                |   |</text>
+    <text x="18" y="233">  |   |                |   |</text>
+    <text x="18" y="247">   \  |                |  /</text>
+    <text x="18" y="261">    \ |                | /</text>
+    <text x="18" y="275">     \|                |/</text>
+    <text x="18" y="289">      |                |</text>
+    <text x="18" y="303">       \              /</text>
+    <text x="18" y="317">        \____________/</text>
+    <text x="18" y="331">      ___/          \___</text>
+    <text x="18" y="345">     /                  \</text>
+    <text x="18" y="359">    /____________________\</text>
+  </g>
+
+  <!-- Identity heading -->
+  <text x="285" y="33" class="heading">
     sudopipeline@github
   </text>
 
-  <text x="25"
-        y="80"
-        font-family="monospace"
-        font-size="15"
-        fill="#c9d1d9">
-    Host: MacBook Air M1
-  </text>
+  <line x1="285" y1="45"
+        x2="780" y2="45"
+        stroke="#30363d"/>
 
-  <text x="25"
-        y="110"
-        font-family="monospace"
-        font-size="15"
-        fill="#c9d1d9">
-    OS: macOS
-  </text>
+  <!-- Systems -->
+  <text x="285" y="65" class="section">SYSTEMS</text>
 
-  <text x="25"
-        y="140"
-        font-family="monospace"
-        font-size="15"
-        fill="#c9d1d9">
-    Shell: Zsh, Bash
-  </text>
+  <text x="285" y="81" class="key">Workstation:</text>
+  <text x="432" y="81" class="value">MacBook Air M1 / macOS</text>
+
+  <text x="285" y="97" class="key">Architecture:</text>
+  <text x="432" y="97" class="value">ARM64</text>
+
+  <text x="285" y="113" class="key">Lab OS:</text>
+  <text x="432" y="113" class="value">RHEL, Ubuntu, Parrot OS</text>
+
+  <text x="285" y="129" class="key">Guest OS:</text>
+  <text x="432" y="129" class="value">Windows 11 on Arm</text>
+
+  <text x="285" y="145" class="key">Shells:</text>
+  <text x="432" y="145" class="value">Zsh, Bash</text>
+
+  <text x="285" y="161" class="key">Virtualization:</text>
+  <text x="432" y="161" class="value">UTM, VMware Fusion</text>
+
+  <!-- Infrastructure -->
+  <text x="285" y="193" class="section">INFRASTRUCTURE</text>
+
+  <text x="285" y="209" class="key">Environments:</text>
+  <text x="432" y="209" class="value">Linux and Windows VMs</text>
+
+  <text x="285" y="225" class="key">Networking:</text>
+  <text x="432" y="225" class="value">DNS, SSH, TCP/IP</text>
+
+  <text x="285" y="241" class="key">Cloud Focus:</text>
+  <text x="432" y="241" class="value">AWS, Microsoft Azure</text>
+
+  <!-- Operations -->
+  <text x="285" y="273" class="section">OPERATIONS</text>
+
+  <text x="285" y="289" class="key">Services:</text>
+  <text x="432" y="289" class="value">systemd</text>
+
+  <text x="285" y="305" class="key">Logging:</text>
+  <text x="432" y="305" class="value">journald, application logs</text>
+
+  <text x="285" y="321" class="key">Diagnostics:</text>
+  <text x="432" y="321" class="value">Services, DNS, connectivity</text>
+
+  <!-- Automation -->
+  <text x="285" y="353" class="section">AUTOMATION</text>
+
+  <text x="285" y="369" class="key">Scripting:</text>
+  <text x="432" y="369" class="value">Bash, Python</text>
+
+  <text x="285" y="385" class="key">Version Control:</text>
+  <text x="432" y="385" class="value">Git, GitHub</text>
+
+  <text x="285" y="401" class="key">Editor:</text>
+  <text x="432" y="401" class="value">VS Code</text>
+
+  <!-- Terminal color palette -->
+  <rect x="285" y="418" width="27" height="12" fill="#484f58"/>
+  <rect x="312" y="418" width="27" height="12" fill="#bf616a"/>
+  <rect x="339" y="418" width="27" height="12" fill="#a3be8c"/>
+  <rect x="366" y="418" width="27" height="12" fill="#ebcb8b"/>
+  <rect x="393" y="418" width="27" height="12" fill="#81a1c1"/>
+  <rect x="420" y="418" width="27" height="12" fill="#b48ead"/>
+  <rect x="447" y="418" width="27" height="12" fill="#88c0d0"/>
+  <rect x="474" y="418" width="27" height="12" fill="#eceff4"/>
 
 </svg>
