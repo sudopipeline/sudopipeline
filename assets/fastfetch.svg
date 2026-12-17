@@ -71,7 +71,7 @@
 
   <!-- Identity heading -->
   <text x="285" y="33" class="heading">
-    sudopipeline@github
+    sudopipeline
   </text>
 
   <line x1="285" y1="45"
@@ -133,7 +133,7 @@
   <text x="432" y="385" class="value">Git, GitHub</text>
 
   <text x="285" y="401" class="key">Editor:</text>
-  <text x="432" y="401" class="value">VS Code</text>
+  <text x="432" y="401" class="value">Vim, Zed, VS Code</text>
 
   <!-- Terminal color palette -->
   <rect x="285" y="418" width="27" height="12" fill="#484f58"/>
